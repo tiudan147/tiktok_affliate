@@ -1,0 +1,64 @@
+publish:
+  mode: post
+  sound_mode: auto
+  default_hashtags:
+  - thoitrangnu
+  - phoidoxinh
+  - outfit
+  - ootd
+  max_posts_per_run: 1
+  min_hours_between_posts: 4.0
+  daily_post_cap: 3
+feedback:
+  viral_views_threshold: 1000
+  low_view_cap: 200
+  min_hours_before_eval: 24
+  preset_reward_step: 0.2
+  preset_penalty_step: 0.25
+  kol_reward_points: 5.0
+  kol_penalty_points: 6.0
+workflow:
+  db_path: data\db\scout.db
+  edited_dir: data\2_edited
+  published_dir: data\3_published
+  profile_dir: data\tiktok_profile
+  delete_raw_after_publish: true
+  archive_to_published_dir: true
+hashtag_radar:
+  enabled: true
+  seed_queries:
+  - phối đồ nữ
+  - váy body
+  - đầm dự tiệc
+  - set đồ nữ
+  core_hashtags:
+  - thoitrangnu
+  - phoidoxinh
+  - outfit
+  - ootd
+  blocked_hashtags:
+  - fyp
+  - xuhuong
+  - viral
+  - tiktok
+  - trending
+  - foryou
+  - foryoupage
+  - reels
+  - xuhuongtiktok
+  - tiktokfashion
+  - nam
+  - trai
+  - mebe
+  - mypham
+  - skincare
+  - makeup
+  - doan
+  - thucung
+  use_creative_center: true
+  max_queries_per_scan: 3
+  target_core_count: 2
+  target_wave_count: 2
+  target_douyin_count: 2
+  max_hashtags_per_post: 6
+  bad_hashtag_uses_threshold: 3

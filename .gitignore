@@ -1,0 +1,28 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+.pytest_cache/
+
+# Environment & Secrets
+.env
+
+# Media & Local Database
+data/0_reject_kol/*
+!data/0_reject_kol/.gitkeep
+data/0_reject_edited/*
+!data/0_reject_edited/.gitkeep
+data/1_raw/*
+!data/1_raw/.gitkeep
+data/2_edited/*
+!data/2_edited/.gitkeep
+data/3_published/*
+!data/3_published/.gitkeep
+data/journals/*
+!data/journals/.gitkeep
+data/db/*
+!data/db/.gitkeep
+data/browser_profile/
+data/tiktok_profile/

@@ -1,0 +1,74 @@
+transform:
+  trim_start_min_sec: 0.15
+  trim_start_max_sec: 0.35
+  trim_end_min_sec: 0.15
+  trim_end_max_sec: 0.35
+  min_keep_duration_sec: 5.5
+  speed_min: 1.03
+  speed_max: 1.07
+  zoom_min_pct: 4.5
+  zoom_max_pct: 8.0
+  brightness_jitter: 0.03
+  contrast_min: 1.02
+  contrast_max: 1.07
+  saturation_min: 1.02
+  saturation_max: 1.08
+  grain_strength: 2
+  enable_vignette: false
+  target_width: 1080
+  target_height: 1920
+  target_fps: 30
+  video_crf: 18
+  video_preset: medium
+  audio_mode: mute
+  always_on_tricks:
+  - trim_edges
+  - asym_crop
+  - crisp_sharpen
+  - strip_sei
+  available_tricks:
+  - trim_edges
+  - hflip
+  - asym_crop
+  - micro_tilt
+  - breathing_zoom
+  - speed_shift
+  - fps_resample
+  - color_eq
+  - color_balance
+  - crisp_sharpen
+  - micro_grain
+  - subtle_frame
+  - micro_fade
+  - strip_sei
+  combo_optional_count: 5
+hook:
+  enabled: false
+  duration_sec: 3.5
+  font_size: 46
+  font_path: ""
+  max_chars_per_line: 22
+  templates:
+  - "Phối đồ chuẩn dáng cực tôn eo"
+  - "Set này mặc đi chơi auto nổi bật"
+  - "Gợi ý outfit nhẹ nhàng mà cuốn"
+  - "Form này lên dáng gọn người lắm"
+  - "Cách phối đồ nhìn sang hẳn ra"
+  - "Outfit đơn giản nhưng cực hút mắt"
+qc:
+  enabled: true
+  sample_frames: 5
+  min_hash_distance: 4.0
+  min_ssim: 0.2
+  min_sharpness_ratio: 0.45
+  require_clean_metadata: true
+  retry_on_low_hash: true
+workflow:
+  max_videos_per_run: 10
+  keep_raw_after_edit: true
+  raw_retention_days: 0
+  db_path: data\db\scout.db
+  raw_dir: data\1_raw
+  edited_dir: data\2_edited
+  reject_edited_dir: data\0_reject_edited
+  fonts_dir: assets\fonts

@@ -1,0 +1,27 @@
+feedback:
+  viral_views_threshold: 1000
+  low_view_cap: 200
+  min_hours_before_eval: 24
+  preset_reward_step: 0.2
+  preset_penalty_step: 0.25
+  kol_reward_points: 5.0
+  kol_penalty_points: 6.0
+  bad_hashtag_uses_threshold: 3
+strategy:
+  min_posts_for_strategy: 3
+  chronic_flop_min_posts: 2
+  chronic_flop_max_avg_views: 120
+  pause_flop_kol_days: 7
+  auto_apply_safe_actions: false
+  sync_max_posts: 20
+  fetch_video_analytics: true
+paths:
+  db_path: data\db\scout.db
+  profile_dir: data\tiktok_profile
+  scout_config_path: config\scout.yaml
+  editor_config_path: config\editor.yaml
+  publisher_config_path: config\publisher.yaml
+  raw_dir: data\1_raw
+  edited_dir: data\2_edited
+  published_dir: data\3_published
+  journals_dir: data\journals
